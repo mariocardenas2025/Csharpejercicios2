@@ -1,0 +1,14 @@
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\bin\Debug\net9.0\Gustavo.exe
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\bin\Debug\net9.0\Gustavo.deps.json
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\bin\Debug\net9.0\Gustavo.runtimeconfig.json
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\bin\Debug\net9.0\Gustavo.dll
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\bin\Debug\net9.0\Gustavo.pdb
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\Gustavo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\Gustavo.AssemblyInfoInputs.cache
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\Gustavo.AssemblyInfo.cs
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\Gustavo.csproj.CoreCompileInputs.cache
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\Gustavo.dll
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\refint\Gustavo.dll
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\Gustavo.pdb
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\Gustavo.genruntimeconfig.cache
+C:\Users\ceden\OneDrive\Desktop\Gustavo\Gustavo\obj\Debug\net9.0\ref\Gustavo.dll
